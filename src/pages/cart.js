@@ -34,7 +34,9 @@ export function renderCart() {
       itemElement.innerHTML = `
         <div class="cart-item__info">
           <h3 class="cart-item__title">${item.name}</h3>
-          <img class="product-card__image" src=${item.image} alt="${item.name}">
+          <div class="cart-item__image-wrapper">
+          <img class="cart-item__image" src="${import.meta.env.BASE_URL}${item.image}" alt="${item.name}" />
+          </div>
           <p class="cart-item__price">Цена: ${item.price} ₸</p>
         </div>
         <div class="cart-item__quantity">
