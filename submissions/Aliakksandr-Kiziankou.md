@@ -2,7 +2,7 @@
 
 ## Участники команды
 - **Автор сдачи:** [@aliaksandr-kiziankou](https://github.com/aliaksandr-kiziankou)
-- **Напарник:** [@AnnStarrySky](https://github.com/AnnStarrySk)
+- **Напарник:** [@AnnStarrySky](https://github.com/AnnStarrySky)
 
 ## О приложении
 CatHome — это учебный командный интернет-магазин товаров для кошек. 
