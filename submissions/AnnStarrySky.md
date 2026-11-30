@@ -1,7 +1,7 @@
 # Project Submission — AnnStarrySky
 
 ## Участники команды
-- **Автор сдачи:** [@AnnStarrySky](https://github.com/AnnStarrySk)
+- **Автор сдачи:** [@AnnStarrySky](https://github.com/AnnStarrySky)
 - **Напарник:** [@aliaksandr-kiziankou](https://github.com/aliaksandr-kiziankou)
 
 ## О приложении
@@ -20,4 +20,4 @@ CatHome — это учебный командный интернет-магаз
 - **Деплой:** [Открыть приложение](https://annstarrysky.github.io/team-store/)
 - **Общий репозиторий:** [GitHub Repository](https://github.com/AnnStarrySky/team-store)
 - **Доска задач:** [GitHub Projects](https://github.com/users/AnnStarrySky/projects/7)
-- **Видео-интервью (в роли кандидата):** [Смотреть запись интервью](https://ссылка-на-видео)
+- **Видео-интервью (в роли кандидата):** [Смотреть запись интервью](https://youtu.be/iGzrZd4Liqw?is=wzJshHDATZgatLdc)
